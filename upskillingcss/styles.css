@@ -1,0 +1,299 @@
+/* Task 2 : CSS Syntax and Comments */
+
+/* Button Styling */
+.cta-button{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Task 3 : Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Task 3 : Element Selector */
+h2{
+    color: white;
+    background: linear-gradient(to right, blue, lightblue);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Task 3 : ID Selector */
+#mainHeader{
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial;
+}
+
+/* Task 3 : Class Selector */
+.eventCard{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 15px;
+    background-color: rgba(0,0,255,0.1);
+}
+
+/* Task 3 : Grouping Selector */
+h3, p{
+    color: darkgreen;
+    font-family: Arial;
+}
+
+/* Task 5 : Typography */
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+p{
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+h1{
+    text-transform: uppercase;
+}
+
+/* Task 6 : Link Styling */
+a:link{
+    color: blue;
+}
+
+a:hover{
+    color: red;
+}
+
+a:active{
+    color: green;
+}
+
+a:visited{
+    color: purple;
+}
+
+nav{
+    padding: 15px;
+}
+
+/* Task 6 : List Styling */
+ul{
+    list-style-type: none;
+    padding: 10px;
+}
+
+li{
+    margin: 10px;
+    padding: 5px;
+}
+
+/* Task 7 : Table Styling */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: lightgray;
+}
+
+/* Task 8 : Input Focus */
+input:focus{
+    outline: 3px solid blue;
+}
+
+/* Visibility Classes */
+.hidden{
+    visibility: hidden;
+}
+
+.none{
+    display: none;
+}
+
+/* Task 9 : Multiple Columns */
+.newsArticle{
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+    padding: 20px;
+}
+
+/* Task 10 : Responsive Design */
+@media screen and (max-width:768px){
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    img{
+        width: 80%;
+    }
+
+    body{
+        font-size: 14px;
+    }
+}/* Task 2 : CSS Syntax and Comments */
+
+/* Button Styling */
+.cta-button{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Task 3 : Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Task 3 : Element Selector */
+h2{
+    color: white;
+    background: linear-gradient(to right, blue, lightblue);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Task 3 : ID Selector */
+#mainHeader{
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial;
+}
+
+/* Task 3 : Class Selector */
+.eventCard{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 15px;
+    background-color: rgba(0,0,255,0.1);
+}
+
+/* Task 3 : Grouping Selector */
+h3, p{
+    color: darkgreen;
+    font-family: Arial;
+}
+
+/* Task 5 : Typography */
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+p{
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+h1{
+    text-transform: uppercase;
+}
+
+/* Task 6 : Link Styling */
+a:link{
+    color: blue;
+}
+
+a:hover{
+    color: red;
+}
+
+a:active{
+    color: green;
+}
+
+a:visited{
+    color: purple;
+}
+
+nav{
+    padding: 15px;
+}
+
+/* Task 6 : List Styling */
+ul{
+    list-style-type: none;
+    padding: 10px;
+}
+
+li{
+    margin: 10px;
+    padding: 5px;
+}
+
+/* Task 7 : Table Styling */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background-color: lightgray;
+}
+
+/* Task 8 : Input Focus */
+input:focus{
+    outline: 3px solid blue;
+}
+
+/* Visibility Classes */
+.hidden{
+    visibility: hidden;
+}
+
+.none{
+    display: none;
+}
+
+/* Task 9 : Multiple Columns */
+.newsArticle{
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+    padding: 20px;
+}
+
+/* Task 10 : Responsive Design */
+@media screen and (max-width:768px){
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    img{
+        width: 80%;
+    }
+
+    body{
+        font-size: 14px;
+    }
+}

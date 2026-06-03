@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern JavaScript Features</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Modern JavaScript Features</h1>
+
+    <div id="output"></div>
+
+    <script>
+
+        // Array of Events
+        const events = [
+            {
+                name: "Music Fest",
+                category: "Music"
+            }
+        ];
+
+        // Spread Operator
+        const clonedEvents = [...events];
+
+        // Default Parameter
+        function showEvent(name = "Unknown Event") {
+
+            return name;
+        }
+
+        // Destructuring
+        const { name, category } = events[0];
+
+        // Display Output
+        const output =
+            document.getElementById("output");
+
+        output.innerHTML = `
+            <h3>Spread Operator</h3>
+
+            <p>
+                Cloned Event:
+                ${clonedEvents[0].name}
+            </p>
+
+            <h3>Default Parameter</h3>
+
+            <p>
+                ${showEvent()}
+            </p>
+
+            <h3>Destructuring</h3>
+
+            <p>
+                Event Name: ${name}
+            </p>
+
+            <p>
+                Category: ${category}
+            </p>
+        `;
+
+        // Console Output
+        console.log(clonedEvents);
+
+    </script>
+
+</body>
+</html>

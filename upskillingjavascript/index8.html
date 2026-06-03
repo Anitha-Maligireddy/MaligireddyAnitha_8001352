@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        input, select, button {
+            margin: 10px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Community Event Registration</h1>
+
+    <!-- Category Dropdown -->
+    <label>Select Category:</label>
+
+    <select id="category">
+        <option value="Music">Music</option>
+        <option value="Sports">Sports</option>
+        <option value="Education">Education</option>
+    </select>
+
+    <br>
+
+    <!-- Search Box -->
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Event"
+    >
+
+    <br>
+
+    <!-- Register Button -->
+    <button id="registerBtn">
+        Register
+    </button>
+
+    <p id="output"></p>
+
+    <script>
+
+        // Button Click Event
+        document.getElementById("registerBtn")
+        .onclick = function () {
+
+            document.getElementById("output")
+            .innerHTML = "Successfully Registered";
+
+            alert("Registration Successful");
+        };
+
+        // Dropdown Change Event
+        document.getElementById("category")
+        .onchange = function () {
+
+            console.log(
+                "Selected Category:",
+                this.value
+            );
+        };
+
+        // Keyboard Event
+        document.getElementById("search")
+        .onkeydown = function () {
+
+            console.log("Typing in search box...");
+        };
+
+    </script>
+
+</body>
+</html>

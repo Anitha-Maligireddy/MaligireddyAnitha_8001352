@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>jQuery Example</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        #card {
+            width: 250px;
+            border: 1px solid black;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>jQuery Demo</h1>
+
+    <!-- Button -->
+    <button id="registerBtn">
+        Register
+    </button>
+
+    <!-- Event Card -->
+    <div id="card">
+
+        <h3>Music Fest</h3>
+
+        <p>Date: 10 June 2026</p>
+
+    </div>
+
+    <p id="output"></p>
+
+    <script>
+
+        // Button Click Event using jQuery
+        $("#registerBtn").click(function () {
+
+            $("#output").html(
+                "Successfully Registered"
+            );
+
+            alert("Button Clicked");
+        });
+
+        // Fade Out and Fade In Effect
+        $("#card")
+            .fadeOut(2000)
+            .fadeIn(2000);
+
+    </script>
+
+</body>
+</html>

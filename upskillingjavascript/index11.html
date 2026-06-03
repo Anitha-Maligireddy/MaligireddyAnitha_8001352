@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        input {
+            display: block;
+            margin: 10px 0;
+            padding: 8px;
+            width: 250px;
+        }
+
+        button {
+            padding: 10px;
+        }
+
+        #error {
+            color: red;
+        }
+
+        #success {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Event Registration Form</h1>
+
+    <form id="myForm">
+
+        <input
+            type="text"
+            name="username"
+            placeholder="Enter Name"
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter Email"
+        >
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+    <p id="error"></p>
+
+    <p id="success"></p>
+
+    <script>
+
+        // Form Submit Event
+        document.getElementById("myForm")
+        .onsubmit = function(event) {
+
+            // Prevent Page Reload
+            event.preventDefault();
+
+            const form = event.target;
+
+            const name =
+                form.elements["username"].value;
+
+            const email =
+                form.elements["email"].value;
+
+            // Validation
+            if(name === "" || email === "") {
+
+                document.getElementById("error")
+                .innerHTML = "All fields are required";
+
+                document.getElementById("success")
+                .innerHTML = "";
+
+            } else {
+
+                document.getElementById("success")
+                .innerHTML =
+                    "Form Submitted Successfully";
+
+                document.getElementById("error")
+                .innerHTML = "";
+
+                console.log("Name:", name);
+                console.log("Email:", email);
+            }
+        };
+
+    </script>
+
+</body>
+</html>

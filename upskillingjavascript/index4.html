@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Functions Example</title>
+</head>
+<body>
+
+    <h1>Community Event Portal</h1>
+
+    <div id="output"></div>
+
+    <script>
+
+        // Add Event Function
+        function addEvent(name) {
+            return `${name} added successfully`;
+        }
+
+        // Register User Function
+        function registerUser(user) {
+            return `${user} registered successfully`;
+        }
+
+        // Higher-Order Function
+        function filterEventsByCategory(events, callback) {
+            return events.filter(callback);
+        }
+
+        // Event Array
+        const events = [
+            {
+                name: "Music Fest",
+                category: "Music"
+            },
+            {
+                name: "Coding Workshop",
+                category: "Education"
+            },
+            {
+                name: "Dance Show",
+                category: "Music"
+            }
+        ];
+
+        // Filter Music Events
+        const musicEvents = filterEventsByCategory(
+            events,
+            event => event.category === "Music"
+        );
+
+        // Closure Example
+        function registrationTracker() {
+
+            let count = 0;
+
+            return function () {
+                count++;
+                return count;
+            };
+        }
+
+        const track = registrationTracker();
+
+        // Display Output
+        const output = document.getElementById("output");
+
+        output.innerHTML = `
+            <p>${addEvent("Music Fest")}</p>
+
+            <p>${registerUser("Anitha")}</p>
+
+            <h3>Music Events</h3>
+
+            <p>${musicEvents[0].name}</p>
+            <p>${musicEvents[1].name}</p>
+
+            <h3>Registration Count</h3>
+
+            <p>${track()}</p>
+            <p>${track()}</p>
+        `;
+
+    </script>
+
+</body>
+</html>

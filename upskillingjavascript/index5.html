@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Objects and Prototypes</title>
+</head>
+<body>
+
+    <h1>Event Details</h1>
+
+    <div id="output"></div>
+
+    <script>
+
+        // Class Creation
+        class Event {
+
+            constructor(name, seats) {
+                this.name = name;
+                this.seats = seats;
+            }
+        }
+
+        // Prototype Method
+        Event.prototype.checkAvailability = function () {
+
+            if (this.seats > 0) {
+                return "Seats Available";
+            } else {
+                return "Event Full";
+            }
+        };
+
+        // Create Object
+        const event1 = new Event("Music Fest", 25);
+
+        // Display Output
+        const output = document.getElementById("output");
+
+        output.innerHTML = `
+            <p><strong>Event Name:</strong> ${event1.name}</p>
+
+            <p><strong>Total Seats:</strong> ${event1.seats}</p>
+
+            <p><strong>Status:</strong> ${event1.checkAvailability()}</p>
+        `;
+
+        // Display object entries in console
+        console.log(Object.entries(event1));
+
+    </script>
+
+</body>
+</html>

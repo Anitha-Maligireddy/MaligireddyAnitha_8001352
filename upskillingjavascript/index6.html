@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arrays and Methods</title>
+</head>
+<body>
+
+    <h1>Event List</h1>
+
+    <div id="output"></div>
+
+    <script>
+
+        // Create Empty Array
+        let events = [];
+
+        // Add Events using push()
+        events.push({
+            name: "Music Night",
+            category: "Music"
+        });
+
+        events.push({
+            name: "Cooking Workshop",
+            category: "Food"
+        });
+
+        events.push({
+            name: "Dance Show",
+            category: "Music"
+        });
+
+        // Filter Music Events
+        const musicEvents = events.filter(
+            event => event.category === "Music"
+        );
+
+        // Map Events
+        const eventCards = events.map(
+            event => `Event: ${event.name}`
+        );
+
+        // Display Output
+        const output = document.getElementById("output");
+
+        output.innerHTML = `
+            <h3>All Events</h3>
+
+            <p>${eventCards.join("<br>")}</p>
+
+            <h3>Music Events</h3>
+
+            <p>
+                ${musicEvents.map(event => event.name).join("<br>")}
+            </p>
+        `;
+
+        // Console Output
+        console.log("All Events:", events);
+
+        console.log("Music Events:", musicEvents);
+
+    </script>
+
+</body>
+</html>

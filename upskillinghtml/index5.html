@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        input[type="submit"] {
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        output {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: green;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h2>Event Registration</h2>
+
+        <form onsubmit="showMessage(); return false;">
+
+            <!-- Name -->
+            <label>Name:</label>
+            <input type="text"
+                   placeholder="Enter your name"
+                   required
+                   autofocus>
+
+            <!-- Email -->
+            <label>Email:</label>
+            <input type="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <!-- Date -->
+            <label>Event Date:</label>
+            <input type="date" required>
+
+            <!-- Event Type -->
+            <label>Event Type:</label>
+            <select required>
+                <option value="">Select Event</option>
+                <option>Music Festival</option>
+                <option>Food Carnival</option>
+                <option>Sports Meet</option>
+            </select>
+
+            <!-- Message -->
+            <label>Message:</label>
+            <textarea placeholder="Enter your message"
+                      rows="4"
+                      required></textarea>
+
+            <!-- Submit Button -->
+            <input type="submit" value="Register">
+
+            <!-- Output -->
+            <output id="result"></output>
+
+        </form>
+
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").innerHTML =
+                "Registration Successful!";
+        }
+    </script>
+
+</body>
+
+</html>
